@@ -1,0 +1,51 @@
+# === Core LaTeX auxiliary files ===
+*.aux
+*.bbl
+*.bbl*
+*.bcf
+*.blg
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.out
+*.toc
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.run.xml
+*.lol
+
+# === Latexmk ===
+latexmkrc
+*.synctex(busy)
+
+# === Bibliography (BibLaTeX / Biber) ===
+*-blx.bib
+
+# === Glossaries ===
+*.glsdefs
+
+# === TikZ / externalization ===
+*.md5
+*.dpth
+
+# === Minted (code highlighting) ===
+_minted*
+*.pyg
+
+# === VS Code settings (optional) ===
+.vscode/
+
+# === macOS / Windows system files ===
+.DS_Store
+Thumbs.db

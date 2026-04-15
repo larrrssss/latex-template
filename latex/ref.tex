@@ -1,0 +1,42 @@
+\addto\captionsngerman{
+	%\renewcommand{\figurename}{Abb.}
+	%\renewcommand{\tablename}{Tab.}
+    \renewcommand{\lstlistingname}{Lst.}
+	\renewcommand{\lstlistlistingname}{Listingverzeichnis}
+}
+
+\newcommand{\anyref}[1]{%
+	\IfBeginWith{#1}{http}%
+	{\href{#1}{#1}}%
+	{%
+		\hyperref[#1]{%
+			\IfBeginWith{#1}{fig}%
+			{\figurename~\ref{#1}}%
+			{%
+				\IfBeginWith{#1}{tab}%
+				{\tablename~\ref{#1}}%
+				{%
+					\IfBeginWith{#1}{lst}%
+					{\lstlistingname~\ref{#1}}%
+					{%
+						\IfBeginWith{#1}{def}%
+						{Definition~\ref{#1}}%
+						{%
+							\IfBeginWith{#1}{apdix}%
+							{Anhang~\ref{#1}}%
+                            {%
+                                \IfBeginWith{#1}{eq}%
+                                {Gleichung~\ref{#1}}%
+                                {%
+    								\IfBeginWith{#1}{sec}%
+    								{Kapitel~\ref{#1}}% (\nameref{#1})
+    								{\textcolor{red}{\textbf{??}}}%
+    							}%
+                            }%
+						}%
+					}%
+				}%
+			}%
+		}%
+	}%
+}%

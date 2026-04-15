@@ -1,0 +1,95 @@
+\documentclass[a4paper, 12pt]{article}
+
+\input{latex/imports}
+\input{latex/listings}
+\input{latex/citation.tex}
+\input{latex/ref.tex}
+
+\newcommand{\getsubmissiondate}{1. April 2026}
+
+%-----------------------------
+%   Document
+%-----------------------------
+
+\begin{document}
+
+\onehalfspacing   
+\sloppy               
+\hbadness=10000000
+
+\include{title}
+
+\pagebreak
+
+%-----------------------------
+%   Inhaltsverzeichnis
+%-----------------------------
+
+\pagenumbering{Roman}
+\setcounter{page}{1}
+
+\tableofcontents
+
+\pagebreak
+
+%-----------------------------
+%   Abbildungsverzeichnis
+%-----------------------------
+
+\section*{Abbildungsverzeichnis}
+\addcontentsline{toc}{section}{Abbildungsverzeichnis}
+\renewcommand{\listfigurename}{}
+\vspace{-35pt}
+\listoffigures
+
+\pagebreak
+
+%-----------------------------
+%   Tabellenverzeichnis
+%-----------------------------
+
+\listoftables
+\addcontentsline{toc}{section}{Tabellenverzeichnis}
+
+\pagebreak
+
+%-----------------------------
+%   Listingverzeichnis
+%-----------------------------
+
+\lstlistoflistings
+\addcontentsline{toc}{section}{\lstlistlistingname}
+
+\pagebreak
+
+%-----------------------------
+%   Abkürzungsverzeichnis
+%-----------------------------
+
+\printglossary[type=acronym,title=Abkürzungsverzeichnis,toctitle=Abkürzungsverzeichnis]
+\printglossary
+
+\pagebreak
+
+%-----------------------------
+%   Content
+%-----------------------------
+
+\pagenumbering{arabic}
+
+\include{sections/beispiel}
+
+%-----------------------------
+%   L I T E R A T U R
+%-----------------------------
+
+\newpage
+\pagenumbering{Roman}
+\setcounter{page}{6}
+
+% Bibliography
+\phantomsection
+\addcontentsline{toc}{section}{\bibname}
+\printbibliography
+
+\end{document}

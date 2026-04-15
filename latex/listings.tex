@@ -1,0 +1,32 @@
+% Dezente Farben für wissenschaftliches Layout
+\definecolor{codegray}{rgb}{0.4,0.4,0.4}       % Zahlen, Rahmen
+\definecolor{codeblue}{rgb}{0.0,0.0,0.6}       % Keywords
+\definecolor{codegreen}{rgb}{0.0,0.5,0.0}      % Kommentare
+\definecolor{codestring}{rgb}{0.55,0.0,0.55}   % Strings
+\definecolor{backcolour}{rgb}{0.98,0.98,0.98}  % Hintergrund
+
+% Stildefinition
+\lstdefinestyle{scientific}{
+    backgroundcolor=\color{backcolour},
+    commentstyle=\color{codegreen}\itshape,       % Kommentare kursiv
+    keywordstyle=\color{codeblue}\bfseries,      % Keywords fett
+    numberstyle=\tiny\color{codegray},           % Zeilennummern
+    stringstyle=\color{codestring},             % Strings
+    basicstyle=\ttfamily\small,                 % Codegröße etwas größer
+    breaklines=true,                            
+    breakatwhitespace=false,
+    captionpos=b,
+    keepspaces=true,
+    numbers=left,
+    numbersep=5pt,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=2,
+    frame=single,                               % leichter Rahmen um Code
+    rulecolor=\color{codegray},                 
+    xleftmargin=2em,
+    xrightmargin=2em
+}
+
+\lstset{style=scientific}

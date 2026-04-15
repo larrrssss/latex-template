@@ -1,0 +1,53 @@
+\usepackage{times}
+\usepackage[ngerman]{babel}
+\usepackage[babel=true]{csquotes}      
+\usepackage[a4paper, top=2.5cm, bottom=2cm, left=3.5cm, right=2.5cm, marginparwidth=1.75cm]{geometry}
+\usepackage{setspace}
+
+\usepackage[hang, bottom]{footmisc}    
+\setlength{\footnotemargin}{0.5em}     
+
+\usepackage[hyphens]{url}
+\usepackage[
+    backend=biber,
+    style=authoryear,
+    citestyle=authoryear,
+    sorting=nyt,
+    sortlocale=de,
+	natbib=true,
+    backref=false,
+	url=true,
+	doi=true]{biblatex}
+\setcounter{biburllcpenalty}{7000}
+\setcounter{biburlucpenalty}{8000}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{float}
+
+\usepackage[toc,acronym,nonumberlist]{glossaries}
+\glsaddall[types=\acronymtype]
+\makeglossaries
+\input{glossary.tex}
+
+\usepackage{hyperref}                  
+\hypersetup{
+    colorlinks,
+    citecolor=black,
+    filecolor=black,
+    linkcolor=black,
+    urlcolor=black
+}
+
+\setlength{\parindent}{0pt}
+
+\usepackage{tabularx}
+\usepackage{booktabs}
+
+\usepackage{tikz}
+\usetikzlibrary{er, positioning}
+
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{xstring}
+\usepackage{hyperref}
